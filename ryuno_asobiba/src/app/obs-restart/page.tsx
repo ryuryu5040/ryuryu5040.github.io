@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const release = {
-  version: "1.0.0",
+  version: "1.1.0",
   filename: "OBS-ReStart-Windows.zip",
-  path: "/downloads/obs-restart/1.0.0/OBS-ReStart-Windows.zip",
-  sha256: "f5f90f187a060e725b41c1dca8be4cc90a4238d4a15072d45b4d8a46085b453f",
+  path: "/downloads/obs-restart/1.1.0/OBS-ReStart-Windows.zip",
+  sha256: "9fbdc420c5849c6317a4768771e837b4e6f541e7f8f4b3a6e8886d562c8693e2",
 };
 
 export const metadata: Metadata = {
@@ -35,21 +35,25 @@ export default function ObsRestartPage() {
         >
           Windows版をダウンロード
         </a>
-        <p className="mt-3 text-sm text-zinc-600">v{release.version} · ZIP · 約10 KB</p>
+        <p className="mt-3 text-sm text-zinc-600">v{release.version} · ZIP</p>
       </section>
 
       <section className="mt-9">
         <h2 className="text-xl font-bold text-lime-950">使い方</h2>
         <ol className="mt-3 list-decimal space-y-2 pl-6 leading-relaxed text-zinc-700">
           <li>ZIPを展開して <code className="break-all">OBS-ReStart.exe</code> を起動します。</li>
-          <li>設定画面でキーを選び、「保存」を押します。初期設定は <kbd className="font-semibold">Ctrl + Alt + Shift + R</kbd> です。</li>
+          <li>
+            キーを変える場合は「キーを入力」を選び、使いたい組み合わせを押します。
+            使える範囲を選び、変更したら「保存」を押します。初期設定は <kbd className="font-semibold">Ctrl + Alt + Shift + R</kbd> です。
+          </li>
           <li>OBSを起動してショートカットを押します。OBSの終了を待ってから、同じOBSを開き直します。</li>
         </ol>
         <p className="mt-4 text-zinc-700">
-          「OBSを操作中だけ有効にする」にチェックを入れると、OBSが手前にある間だけ使えます。
-          設定を変えるには、タスクバーの通知領域のアイコンを右クリックして「設定を開く」を選びます。
+          「トレイにしまう」のあと、同じEXEをもう一度起動すると設定を開けます。
+          タスクバーの通知領域にある緑色の矢印アイコンからも開けます。
           再起動すると録画や配信は終了します。
         </p>
+        <p className="mt-2 text-sm text-zinc-600">旧版から更新する場合は、通知領域のメニューで旧版を終了してから新版を起動してください。</p>
       </section>
 
       <section className="mt-8 border-t border-lime-200 pt-5 text-sm leading-relaxed text-zinc-600">
