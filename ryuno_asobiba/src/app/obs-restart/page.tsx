@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const release = {
-  version: "1.1.1",
+  version: "1.1.2",
   filename: "OBS-ReStart-Windows.zip",
-  path: "/downloads/obs-restart/1.1.1/OBS-ReStart-Windows.zip",
-  sha256: "17c40ed8824686cdeb1df7432d6a8e499fffb34c7cc346b0eed918b4c6485bdc",
+  path: "/downloads/obs-restart/1.1.2/OBS-ReStart-Windows.zip",
+  sha256: "9022a2d3f67e49e5ac3fa5181061f4891e47a1c2c4beec718606ae985e1a8981",
 };
 
 export const metadata: Metadata = {
