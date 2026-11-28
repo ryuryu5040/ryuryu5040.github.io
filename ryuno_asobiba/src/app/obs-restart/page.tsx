@@ -60,6 +60,20 @@ export default function ObsRestartPage() {
         <p className="mt-2 text-sm text-zinc-600">旧版から更新する場合は、通知領域のメニューで旧版を終了してから新版を起動してください。</p>
       </section>
 
+      <section className="mt-9">
+        <h2 className="text-xl font-bold text-lime-950">再起動後にプロジェクターを復元する</h2>
+        <ol className="mt-3 list-decimal space-y-2 pl-6 leading-relaxed text-zinc-700">
+          <li>OBSの「設定」→「一般」→「プロジェクター」で「終了時にプロジェクターを保存する」をオンにします。</li>
+          <li>復元したいプロジェクターを開いたまま、このツールのショートカットでOBSを再起動します。</li>
+        </ol>
+        <p className="mt-3 text-sm leading-relaxed text-zinc-600">
+          この設定はOBSを手動で起動したときにも効きます。
+          <a href="https://obsproject.com/kb/power-of-projectors" className="ml-1 font-medium text-lime-800 underline underline-offset-4">
+            OBS公式のプロジェクターガイド
+          </a>
+        </p>
+      </section>
+
       <section className="mt-8 border-t border-lime-200 pt-5 text-sm leading-relaxed text-zinc-600">
         <p>
           Windows用の非公式ツールです。OBS Studio本体は
