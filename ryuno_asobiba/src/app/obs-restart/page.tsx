@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const release = {
-  version: "1.1.2",
+  version: "1.2.0",
   filename: "OBS-ReStart-Windows.zip",
-  path: "/downloads/obs-restart/1.1.2/OBS-ReStart-Windows.zip",
-  sha256: "9022a2d3f67e49e5ac3fa5181061f4891e47a1c2c4beec718606ae985e1a8981",
+  path: "/downloads/obs-restart/1.2.0/OBS-ReStart-Windows.zip",
+  sha256: "b0347d221c68d11867e5734e11b6f3d79c8a107f4434c54920559a45d37103b1",
 };
 
 export const metadata: Metadata = {
@@ -52,6 +52,10 @@ export default function ObsRestartPage() {
           「トレイにしまう」のあと、同じEXEをもう一度起動すると設定を開けます。
           タスクバーの通知領域にある緑色の矢印アイコンからも開けます。
           再起動すると録画や配信は終了します。
+        </p>
+        <p className="mt-3 text-zinc-700">
+          PCを起動するたびに使う場合は「Windowsにサインインしたときに自動起動する」をオンにして保存します。
+          次のサインインから通知領域に表示されます。
         </p>
         <p className="mt-2 text-sm text-zinc-600">旧版から更新する場合は、通知領域のメニューで旧版を終了してから新版を起動してください。</p>
       </section>
